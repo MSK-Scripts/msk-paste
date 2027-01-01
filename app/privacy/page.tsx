@@ -34,7 +34,7 @@ export default async function PrivacyPage() {
 
   return (
     <SiteFrame>
-      <PageHead title={t('title')} lead={t('lastUpdated', { date: '2026-10-30' })} />
+      <PageHead title={t('title')} lead={t('lastUpdated', { date: '2027-01-01' })} />
       <div className="tool-column py-[var(--space-section)]">
         <div className="grid max-w-[65ch] gap-8">
 

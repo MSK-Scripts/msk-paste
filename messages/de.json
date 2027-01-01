@@ -19,7 +19,7 @@
     "title": "Impressum",
     "section1Title": "Angaben gemäß § 5 DDG",
     "addressName": "Moritz Kohm",
-    "addressLines": "c/o Impressumservice Dein-Impressum\nStettiner Str. 41\n35410 Hungen\nDeutschland",
+    "addressLines": "Hauptstraße 103\n68535 Edingen-Neckarhausen\nDeutschland",
     "contactTitle": "Kontakt",
     "contactEmail": "E-Mail: info@msk-scripts.de",
     "noAdsTitle": "Nutzung der Kontaktdaten für Werbezwecke ausgeschlossen",
@@ -178,7 +178,7 @@
     },
     "controller": {
       "title": "2. Verantwortlicher",
-      "text": "Verantwortlich im Sinne der DSGVO ist:\nMoritz Kohm\nc/o Impressumservice Dein-Impressum\nStettiner Str. 41\n35410 Hungen\nDeutschland\nE-Mail: info@msk-scripts.de"
+      "text": "Verantwortlich im Sinne der DSGVO ist:\nMoritz Kohm\nHauptstraße 103\n68535 Edingen-Neckarhausen\nDeutschland\nE-Mail: info@msk-scripts.de"
     },
     "dpo": {
       "title": "3. Datenschutzbeauftragter",
@@ -186,7 +186,7 @@
     },
     "hosting": {
       "title": "4. Hosting & Server-Log-Dateien",
-      "text": "Diese Website wird auf Servern der netcup GmbH (Daimlerstraße 25, 76185 Karlsruhe) betrieben. Mit netcup besteht ein Vertrag zur Auftragsverarbeitung gemäß Art. 28 DSGVO.\n\nBeim Aufruf der Website werden vom Hosting-Provider automatisch technische Informationen in Server-Logfiles erfasst (Browsertyp, Betriebssystem, Referrer-URL, Hostname, Uhrzeit der Anfrage, IP-Adresse). Diese Daten werden ausschließlich zu Zwecken der technischen Bereitstellung, Stabilität und Sicherheit verarbeitet und gelöscht, sobald sie zur Erreichung dieser Zwecke nicht mehr erforderlich sind.\n\nRechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer technisch fehlerfreien Bereitstellung)."
+      "text": "Diese Website wird auf Servern der netcup GmbH (Daimlerstraße 25, 76185 Karlsruhe) betrieben. Mit netcup besteht ein Vertrag zur Auftragsverarbeitung gemäß Art. 28 DSGVO.\n\nBeim Aufruf der Website werden vom Hosting-Provider automatisch technische Informationen in Server-Logfiles erfasst (Browsertyp, Betriebssystem, Referrer-URL, Hostname, Uhrzeit der Anfrage, IP-Adresse). Diese Daten werden ausschließlich zu Zwecken der technischen Bereitstellung, Stabilität und Sicherheit verarbeitet und gelöscht, sobald sie zur Erreichung dieser Zwecke nicht mehr erforderlich sind.\n\nRechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer technisch fehlerfreien Bereitstellung).\n\nSicherungen: Die Datenbank sichern wir jeden Tag. Eine Kopie dieser Sicherungen liegt außerhalb unseres Servers bei der Hetzner Online GmbH (Industriestr. 25, 91710 Gunzenhausen), in einem Rechenzentrum in Deutschland. Wir verschlüsseln sie vor der Übertragung, Hetzner kann den Inhalt nicht lesen. Mit Hetzner besteht ein Vertrag zur Auftragsverarbeitung gemäß Art. 28 DSGVO. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse daran, den Dienst nach einem Ausfall wiederherstellen zu können)."
     },
     "data": {
       "title": "5. Verarbeitete Daten",
@@ -206,7 +206,7 @@
     },
     "retention": {
       "title": "9. Speicherdauer",
-      "text": "Pastes werden nach Ablauf des gewählten Zeitraums automatisch und unwiderruflich gelöscht. „Burn after read“-Pastes werden direkt nach dem ersten Aufruf entfernt. Du kannst eine Paste jederzeit mit deinem Lösch-Token vorzeitig löschen.\n\nDer mit einer Paste gespeicherte IP-Hash (Abschnitt 5) wird zusammen mit der Paste gelöscht. Er dient dazu, die Zahl der Pastes je Adresse und Tag zu begrenzen. Für das stündliche Rate-Limit werden IP-Hashes außerdem kurz im Arbeitsspeicher gehalten und nach 1 Stunde verworfen. Um wiederholten Spam zu erkennen, wird ein Hash des eingefügten Inhalts 24 Stunden im Arbeitsspeicher gehalten; er bezieht sich nicht auf deine Person.\n\nServer-Logs werden gelöscht, sobald sie zur technischen Bereitstellung und Sicherheit nicht mehr erforderlich sind."
+      "text": "Pastes werden nach Ablauf des gewählten Zeitraums automatisch und unwiderruflich gelöscht. „Burn after read“-Pastes werden direkt nach dem ersten Aufruf entfernt. Du kannst eine Paste jederzeit mit deinem Lösch-Token vorzeitig löschen.\n\nIn den Sicherungen (Abschnitt 4) kann eine gelöschte Paste noch bis zu sechs Wochen enthalten sein. Danach werden auch diese gelöscht.\n\nDer mit einer Paste gespeicherte IP-Hash (Abschnitt 5) wird zusammen mit der Paste gelöscht. Er dient dazu, die Zahl der Pastes je Adresse und Tag zu begrenzen. Für das stündliche Rate-Limit werden IP-Hashes außerdem kurz im Arbeitsspeicher gehalten und nach 1 Stunde verworfen. Um wiederholten Spam zu erkennen, wird ein Hash des eingefügten Inhalts 24 Stunden im Arbeitsspeicher gehalten; er bezieht sich nicht auf deine Person.\n\nServer-Logs werden gelöscht, sobald sie zur technischen Bereitstellung und Sicherheit nicht mehr erforderlich sind."
     },
     "rights": {
       "title": "10. Deine Rechte",

@@ -19,7 +19,7 @@
     "title": "Legal Notice",
     "section1Title": "Information according to § 5 DDG",
     "addressName": "Moritz Kohm",
-    "addressLines": "c/o Impressumservice Dein-Impressum\nStettiner Str. 41\n35410 Hungen\nGermany",
+    "addressLines": "Hauptstraße 103\n68535 Edingen-Neckarhausen\nGermany",
     "contactTitle": "Contact",
     "contactEmail": "Email: info@msk-scripts.de",
     "noAdsTitle": "Use of contact data for advertising purposes excluded",
@@ -178,7 +178,7 @@
     },
     "controller": {
       "title": "2. Data controller",
-      "text": "Controller in the sense of the GDPR:\nMoritz Kohm\nc/o Impressumservice Dein-Impressum\nStettiner Str. 41\n35410 Hungen\nGermany\nEmail: info@msk-scripts.de"
+      "text": "Controller in the sense of the GDPR:\nMoritz Kohm\nHauptstraße 103\n68535 Edingen-Neckarhausen\nGermany\nEmail: info@msk-scripts.de"
     },
     "dpo": {
       "title": "3. Data protection officer",
@@ -186,7 +186,7 @@
     },
     "hosting": {
       "title": "4. Hosting & server log files",
-      "text": "This website is operated on servers of netcup GmbH (Daimlerstraße 25, 76185 Karlsruhe, Germany). A data processing agreement pursuant to Art. 28 GDPR has been concluded with netcup.\n\nWhen the website is accessed, the hosting provider automatically collects technical information in server log files (browser type, operating system, referrer URL, hostname, time of request, IP address). This data is processed exclusively for the purposes of technical operation, stability and security and is deleted as soon as it is no longer required to achieve these purposes.\n\nLegal basis: Art. 6 (1) (f) GDPR (legitimate interest in error-free technical provision)."
+      "text": "This website is operated on servers of netcup GmbH (Daimlerstraße 25, 76185 Karlsruhe, Germany). A data processing agreement pursuant to Art. 28 GDPR has been concluded with netcup.\n\nWhen the website is accessed, the hosting provider automatically collects technical information in server log files (browser type, operating system, referrer URL, hostname, time of request, IP address). This data is processed exclusively for the purposes of technical operation, stability and security and is deleted as soon as it is no longer required to achieve these purposes.\n\nLegal basis: Art. 6 (1) (f) GDPR (legitimate interest in error-free technical provision).\n\nBackups: We back up the database every day. A copy of these backups is kept outside our server with Hetzner Online GmbH (Industriestr. 25, 91710 Gunzenhausen, Germany), in a data centre in Germany. We encrypt it before the transfer, and Hetzner cannot read the content. A data processing agreement pursuant to Art. 28 GDPR is in place with Hetzner. Legal basis: Art. 6 (1) (f) GDPR (legitimate interest in being able to restore the service after an outage)."
     },
     "data": {
       "title": "5. Data we process",
@@ -206,7 +206,7 @@
     },
     "retention": {
       "title": "9. Retention",
-      "text": "Pastes are automatically and permanently deleted after their chosen expiration window. \"Burn after read\" pastes are wiped immediately after the first successful view. You can delete a paste at any time using its delete token.\n\nThe IP hash stored with a paste (section 5) is deleted together with the paste. It is used to limit how many pastes one address can create per day. For the hourly rate limit, IP hashes are also kept briefly in memory and discarded after one hour. To recognise repeated spam, a hash of the pasted content is kept in memory for 24 hours; it does not refer to you.\n\nServer logs are deleted as soon as they are no longer required for the technical operation and security of the service."
+      "text": "Pastes are automatically and permanently deleted after their chosen expiration window. \"Burn after read\" pastes are wiped immediately after the first successful view. You can delete a paste at any time using its delete token.\n\nA deleted paste can remain in the backups (section 4) for up to six weeks. After that, the backups are deleted as well.\n\nThe IP hash stored with a paste (section 5) is deleted together with the paste. It is used to limit how many pastes one address can create per day. For the hourly rate limit, IP hashes are also kept briefly in memory and discarded after one hour. To recognise repeated spam, a hash of the pasted content is kept in memory for 24 hours; it does not refer to you.\n\nServer logs are deleted as soon as they are no longer required for the technical operation and security of the service."
     },
     "rights": {
       "title": "10. Your rights",
